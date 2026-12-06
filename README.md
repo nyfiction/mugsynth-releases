@@ -2,8 +2,7 @@
 
 ![The Mug Synth window](screenshot.png)
 
-Mug Synth is a polyphonic, analog-style synthesizer for Logic Pro, GarageBand and other Audio Unit
-hosts. Every note plays through two complete sound chains, one for the left side and one for the
+Mug Synth is a polyphonic, analog-style synthesizer: an Audio Unit plug-in for the Mac. Every note plays through two complete sound chains, one for the left side and one for the
 right, so pads, brass and strings can breathe and drift across the stereo field while basses stay
 solid in the centre. It has three stackable oscillators, a Moog-style ladder and a brighter CS-style
 filter, a modulation matrix, expressive velocity, aftertouch (including MPE) and ribbon control,
@@ -13,7 +12,7 @@ a hall reverb, and dozens of ready-to-play presets.
 
 - macOS 12 or later
 - A Mac with Apple Silicon (M1 or later)
-- An Audio Unit host such as Logic Pro or GarageBand
+- A music app that loads Audio Unit instrument plug-ins
 
 ## Download
 
@@ -30,6 +29,6 @@ The installer isn't signed with a paid Apple developer certificate, so macOS sto
    note about the installer, click **Open Anyway**.
 3. Confirm with your password or Touch ID, then click **Open Anyway** again.
 4. Follow the installer. It asks for your Mac's password because it installs for all users.
-5. Quit Logic or GarageBand completely (Cmd-Q) if it was open, and open it again.
+5. If your music app was open, quit it completely (Cmd-Q) and open it again.
 
-Then create a Software Instrument track and choose **AU Instruments > NY > Mug Synth**.
+Then load **Mug Synth** as an Audio Unit instrument; it is listed under **NY > Mug Synth**.
