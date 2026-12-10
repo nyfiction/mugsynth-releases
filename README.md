@@ -35,7 +35,7 @@ Then load **Mug Synth** as an Audio Unit instrument; it is listed under **NY > M
 
 ## Credits
 
-Mug Synth was created by **Nir Yaniv** (NY). It is built with **MakeASound**, the audio plug-in library by
+Mug Synth was created by **Nir Yaniv**. It is built with **MakeASound**, the audio plug-in library by
 **Eyal Amir**, and his libraries eacp (the window and its graphics), Miro, EADataStructures, ESIMD and
 ResEmbed (MIT licence); Apple's AudioUnitSDK (Apache License 2.0); and NY's own EffectsCore (filters and
 stereo effects) and PerKeyPressure (per-key aftertouch) libraries. Their licence texts are in the zip's
