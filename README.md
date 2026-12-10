@@ -17,7 +17,7 @@ a hall reverb, and dozens of ready-to-play presets.
 ## Download
 
 **[Download the latest version](https://github.com/nyfiction/mugsynth-releases/releases/latest)** and open the zip. It contains
-the installer, a READ ME FIRST and a Getting Started guide.
+the installer, a READ ME FIRST, a Getting Started guide and the licences of the libraries it uses.
 
 ## Installing the first time ("Open Anyway")
 
@@ -32,3 +32,11 @@ The installer isn't signed with a paid Apple developer certificate, so macOS sto
 5. If your music app was open, quit it completely (Cmd-Q) and open it again.
 
 Then load **Mug Synth** as an Audio Unit instrument; it is listed under **NY > Mug Synth**.
+
+## Credits
+
+Mug Synth was created by **Nir Yaniv** (NY). It is built with **MakeASound**, the audio plug-in library by
+**Eyal Amir**, and his libraries eacp (the window and its graphics), Miro, EADataStructures, ESIMD and
+ResEmbed (MIT licence); Apple's AudioUnitSDK (Apache License 2.0); and NY's own EffectsCore (filters and
+stereo effects) and PerKeyPressure (per-key aftertouch) libraries. Their licence texts are in the zip's
+Licenses.txt.
