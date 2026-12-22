@@ -10,26 +10,22 @@ a hall reverb, and dozens of ready-to-play presets.
 
 ## Download
 
-**[Download the latest version](https://github.com/nyfiction/mugsynth-releases/releases/latest)** and pick the zip for your system under
-"Assets". Each zip holds the installer, a READ ME FIRST, a Getting Started guide and the licences of the libraries
-it uses.
+**[Download the latest version](https://github.com/nyfiction/mugsynth-releases/releases/latest)** and pick the file for your system under
+"Assets": .pkg for the Mac, .zip for Windows. Each includes a Getting Started guide and the licences of the libraries it
+uses.
 
 ## macOS (Audio Unit)
 
 **Requirements**: macOS 12 or later, on a Mac with Apple Silicon (M1 or later), and a music app that loads Audio Unit
-instrument plug-ins. Download `MugSynth-<version>-macOS-AppleSilicon.zip`.
+instrument plug-ins. Download `MugSynth-<version>-macOS-AppleSilicon.pkg`.
 
-**Installing the first time ("Open Anyway")**:
+**Installing**:
 
-The installer isn't signed with a paid Apple developer certificate, so macOS stops it the first time:
+1. Double-click the downloaded file and follow the installer. It is signed with an Apple developer certificate and checked by Apple.
+   It asks for your Mac's password because it installs for all users.
+2. If your music app was open, quit it completely (Cmd-Q) and open it again.
 
-1. Double-click the installer (.pkg). macOS says it "can't be opened" or that Apple "could not verify" it.
-   Click **Done** (not "Move to Trash").
-2. Open **System Settings > Privacy & Security** and scroll down to the **Security** section. Next to a
-   note about the installer, click **Open Anyway**.
-3. Confirm with your password or Touch ID, then click **Open Anyway** again.
-4. Follow the installer. It asks for your Mac's password because it installs for all users.
-5. If your music app was open, quit it completely (Cmd-Q) and open it again.
+The Getting Started guide is in **Applications > NY Plug-ins**; the small **?** in the window opens it too.
 
 Then load **Mug Synth** as an Audio Unit instrument; it is listed under **NY > Mug Synth**.
 
@@ -54,7 +50,7 @@ Mug Synth was created by **Nir Yaniv**. It is built with **MakeASound**, the aud
 **Eyal Amir**, and his libraries eacp (the window and its graphics), Miro, EADataStructures, ESIMD and
 ResEmbed (MIT licence); Apple's AudioUnitSDK (Apache License 2.0); Steinberg's VST 3 SDK (MIT licence); and NY's
 own EffectsCore (filters and stereo effects) and PerKeyPressure (per-key aftertouch) libraries. Their licence texts
-are in each zip's Licenses.txt. VST is a trademark of Steinberg Media Technologies GmbH.
+come with each download. VST is a trademark of Steinberg Media Technologies GmbH.
 
 ## Licence and trademarks
 
